@@ -12,7 +12,7 @@ the logo SVGs from `assets/wordmark-outlines.json`.
 
 ## What the site says (plan version 4, 2026-11-08)
 
-The page follows `outlier-resilience-company/PLAN.md` version 4: **Driving AI you own, proven
+The page follows `company/PLAN.md` version 4: **Driving AI you own, proven
 by design.** White-box driving models, calibrated on real vehicles, proven to stay within
 stated safe limits, low compute and energy efficient. Never "certified safe". The retired
 line "Prove more, simulate less" does not come back.
