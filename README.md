@@ -21,7 +21,8 @@ show Zach a preview first: a push deploys it. Never "certified safe". "Prove mor
 driving scenario (for example, braking at dusk, a large animal at speed, a detector trained
 with lidar labels), shown with the same three numbers: proven range, compute (watts and
 latency) and energy. Add them to the page as they become public, replacing the schematic
-map with a real one. Open demo features are for research and benchmarking, not road use.
+map with a real one. The license for open models is not decided
+yet (`company/PLAN.md` section 5).
 
 `assets/og.png` is a 1200x630 screenshot of `tools/og.html`:
 
