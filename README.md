@@ -10,12 +10,12 @@ python3 -m http.server 8000     # then open http://localhost:8000
 `assets/` holds the logo, font, picture and social images. `tools/build-assets.py` draws
 the logo SVGs from `assets/wordmark-outlines.json`.
 
-## What the site says (plan version 4, 2026-11-08)
+## What the site says
 
-The page follows `company/PLAN.md` version 4: **Driving AI you own, proven
-by design.** White-box driving models, calibrated on real vehicles, proven to stay within
-stated safe limits, low compute and energy efficient. Never "certified safe". The retired
-line "Prove more, simulate less" does not come back.
+**Driving AI you own, proven by design**, written 2026-11-08. It still fits the plan of record
+(`company/PLAN.md`, version 7, 2026-12-30: cheaper, faster open source AI with mathematical proof, Level 2
+first), but it does not yet say open source, Level 2 or low cost. Rewrite it after the new pitch deck, and
+show Zach a preview first: a push deploys it. Never "certified safe". "Prove more, simulate less" does not come back.
 
 **Next: demos of actual AV features.** Each demo is an AI model that handles one real
 driving scenario (for example, braking at dusk, a large animal at speed, a detector trained
